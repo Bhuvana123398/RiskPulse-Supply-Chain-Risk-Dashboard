@@ -1,0 +1,9 @@
+# Large raw dataset
+data/DataCoSupplyChainDataset.csv
+
+# API keys / environment files
+.env
+
+# Python cache
+__pycache__/
+*.pyc
