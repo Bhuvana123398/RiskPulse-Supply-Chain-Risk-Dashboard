@@ -3,7 +3,7 @@ from newsapi import NewsApiClient
 from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
 
 # Initialize
-api = NewsApiClient(api_key='your_actual_api_key')
+api = NewsApiClient(api_key='YOUR_API_KEY')
 analyzer = SentimentIntensityAnalyzer()
 regions = ['Western Europe', 'South Asia', 'Central America', 'Oceania', 'Southeast Asia']
 results = []
