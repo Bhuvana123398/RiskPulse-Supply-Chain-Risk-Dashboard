@@ -1,6 +1,24 @@
-Region,Sentiment_Risk
-Western Europe,6.64
-South Asia,5.6
-Central America,6.01
-Oceania,3.63
-Southeast Asia,6.34
+Region,Sentiment_Risk,Article_Count,Top_Risk_Headline
+Canada,5.05,100,"AEW Redemption: Double Chain Match Was Twice as Violent, Twice as Bad"
+Caribbean,4.77,72,"FIFA kills $4.2B private equity deal after UEFA boycott threat, raising questions about sports finance future"
+Central Africa,4.67,12,Why Conflict Gold Sanctions Fail
+Central America,3.89,50,Beef crisis worsens as Tyson shuts plants amid historic cattle shortage -  spurring fears steak prices will SOAR even higher
+Central Asia,4.4,33,How Ukraine’s strikes on Russian warehouses became a problem in Kyrgyzstan
+East Africa,4.15,43,Why Conflict Gold Sanctions Fail
+East of USA,,0,No relevant articles found
+Eastern Asia,,0,No relevant articles found
+Eastern Europe,4.49,46,"US military GPS jamming exercise suspected of contributing to civilian plane crash in New Mexico — medevac flight lost signal before flying into a mountain, killing everyone onboard"
+North Africa,4.8,31,"A New Food Crisis From the Strait of Hormuz to the Black Sea, From the Danube to the Rhine"
+Northern Europe,4.34,14,KCNA Commentary on NATO's Frantic War Preparations
+Oceania,4.07,27,"Myanmar Approves Death Penalty for Forced Scam Labor, Life for Crypto Fraud"
+South America,4.92,100,Fears incurable mad cow-like disease could jump to humans as new threat closes in on US
+South Asia,4.8,64,The Gulf’s Escalation: From Regional War to Systemic Crisis
+South of  USA,,0,No relevant articles found
+Southeast Asia,4.83,99,The Gulf’s Escalation: From Regional War to Systemic Crisis
+Southern Africa,4.42,12,JPMorgan warns of potential 2027 global food crisis driven by Hormuz disruptions and El NiÃ±o
+Southern Europe,4.53,14,Warming seas around Ireland will kill species and damage tourism
+US Center,7.55,1,Development of a predictive model for meglumine antimoniate treatment failure in patients with cutaneous leishmaniasis: Aretrospective cohort study
+West Africa,4.9,64,JPMorgan warns of potential 2027 global food crisis driven by Hormuz disruptions and El NiÃ±o
+West Asia,4.46,100,The U.S. Navy’s Missile Problem in the Shadow of the Iran War
+West of USA,,0,No relevant articles found
+Western Europe,4.87,47,KCNA Commentary on NATO's Frantic War Preparations
